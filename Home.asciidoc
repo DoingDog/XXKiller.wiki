@@ -26,6 +26,7 @@
   d2a 纯域名转换adblock拦截器
   h2w hosts转换adblock白名单 （为什么你要这样做？）
   h2a hosts转换adblock拦截器
+  对于上面四条，默认为"||xxx.com"格式。如果需要"|xxx.com"可以在后面加一个a “d2wa以此类推”
   a2w 拦截器转白名单 （为什么你要这样做？）
   w2a 白名单转拦截器 （为什么你要这样做？）
   c2w Rule-set转换adblock白名单
