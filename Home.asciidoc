@@ -1,0 +1,37 @@
+直接使用方式？复制链接，导入拦截器（软件，插件），更新，重启设备和浏览器（可选）
+就这么简单
+
+
+觉得规则数量，类型或其他不合适，可以注册github账号后fork
+随后按照以下方式修改内容
+
+1 在此处 https://github.com/settings/tokens 创建一个名为 GITHUB_TOKEN 的token，给全部权限
+  可以搜索教程 github创建PAT
+
+2 修改 .github/workflows/xxkiller.yml 的cron一行 （第四行），更改运行频率和时间 具体可以搜索github cron格式
+  （可选）
+
+3 在 RMaker/aa/custom-rules/ 上传你需要的本地自定义规则。这个文件夹所有文件都会被合并
+  （可选）
+
+4 修改 /RMaker/rule-list.ini 文件内的链接。
+  说明
+    （1）所有分号开始的行是注释。每行第一个空格之后所有内容也是注释
+    （2）链接不能有空格，如果有用%20代替
+    （3）如果没有特殊需要，请按照“raw=链接 注释"方式修改
+
+5 关于操作命令 （等号前的内容）
+
+  d2w 纯域名转换adblock白名单
+  d2a 纯域名转换adblock拦截器
+  h2w hosts转换adblock白名单 （为什么你要这样做？）
+  h2a hosts转换adblock拦截器
+  a2w 拦截器转白名单 （为什么你要这样做？）
+  w2a 白名单转拦截器 （为什么你要这样做？）
+  c2w Rule-set转换adblock白名单
+  c2a Rule-set转换adblock拦截器
+  raw及其他 无效果
+
+6 最后一步：到上面的actions菜单，启用actions，等待运行时间到，或手动运行 （dispatch）
+
+7 在branch main获得w.txt
