@@ -11,10 +11,12 @@
 2 修改 .github/workflows/xxkiller.yml 的cron一行 （第四行），更改运行频率和时间 具体可以搜索github cron格式
   （可选）
 
-3 在 RMaker/aa/custom-rules/ 上传你需要的本地自定义规则。这个文件夹所有文件都会被合并
+3 在 RMaker/创建或重命名某一个文件名的文件夹/custom-rules/ 上传你需要的本地自定义规则。这个文件夹所有文件都会被合并
   （可选）
 
-4 修改 /RMaker/rule-list.ini 文件内的链接。
+记住此处的文件名 默认为w adguard allow 可删除 复制 修改
+
+4 修改 /RMaker/文件名/rule-list.ini 文件内的链接。
   说明
     （1）所有分号开始的行是注释。每行第一个空格之后所有内容也是注释
     （2）链接不能有空格，如果有用%20代替
@@ -33,6 +35,8 @@
   c2a Rule-set转换adblock拦截器
   raw及其他 无效果
 
-6 最后一步：到上面的actions菜单，启用actions，等待运行时间到，或手动运行 （dispatch）
+6 修改 .github/workflows/xxkiller.yml 的make 部分，按格式添加 删除 更改文件名 默认w adguard allow
 
-7 在branch main获得w.txt
+7 最后一步：到上面的actions菜单，启用actions，等待运行时间到，或手动运行 （dispatch）
+
+8 在branch main获得文件名.txt
